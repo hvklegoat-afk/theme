@@ -1,0 +1,45 @@
+{
+  "spec": 2,
+  "name": "Theme Test (loud)",
+  "description": "Obvious red/blue colors to check that themes apply at all.",
+  "authors": [
+    {
+      "name": "test"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#aa0000",
+      "#aa0000"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#aa0000",
+      "#aa0000"
+    ],
+    "CHAT_BACKGROUND": [
+      "#aa0000",
+      "#aa0000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#0000aa",
+      "#0000aa"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#0000aa",
+      "#0000aa"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#00aa00",
+      "#00aa00"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#00aa00",
+      "#00aa00"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#aaaa00",
+      "#aaaa00"
+    ]
+  },
+  "rawColors": {}
+}
