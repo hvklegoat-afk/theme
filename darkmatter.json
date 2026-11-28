@@ -1,0 +1,67 @@
+{
+  "spec": 2,
+  "name": "Dark Matter",
+  "description": "Cold, dark and frosty. Mobile port of the Dark Matter palette (#161921 / #101218 / #0c0e12, accent #25ace8).",
+  "authors": [
+    {
+      "name": "Tropical (original Dark Matter)"
+    },
+    {
+      "name": "Hammock (original Dark Matter)"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#161921",
+      "#161921"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#101218",
+      "#101218"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0c0e12",
+      "#0c0e12"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0c0e12",
+      "#0c0e12"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#161921",
+      "#161921"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#101218",
+      "#101218"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#101218",
+      "#101218"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#1d2a36",
+      "#1d2a36"
+    ],
+    "CHAT_BACKGROUND": [
+      "#161921",
+      "#161921"
+    ],
+    "INPUT_BACKGROUND": [
+      "#0c0e12",
+      "#0c0e12"
+    ],
+    "TEXT_BRAND": [
+      "#25ace8",
+      "#25ace8"
+    ],
+    "TEXT_LINK": [
+      "#25ace8",
+      "#25ace8"
+    ]
+  },
+  "rawColors": {
+    "BRAND_500": "#25ace8",
+    "BRAND_600": "#1d6586"
+  }
+}
